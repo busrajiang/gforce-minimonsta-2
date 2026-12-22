@@ -62,3 +62,4 @@ Learn the modular panel's routing before you touch presets. Read the signal path
 Gforce Minimonsta 2 is a product of Gforce Software. Minimoog and Model D are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:773ddf77b4 -->
+
